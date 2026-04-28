@@ -1,0 +1,30 @@
+# Large data files — too big for GitHub (>100MB)
+data/processed/online_retail_clean.csv
+data/processed/online_retail_customers.csv
+data/processed/tableau_main.csv
+
+# Raw dataset — large file, tracked via Git LFS or excluded
+online_retail_II.csv
+
+# Keep these processed files (small enough)
+!data/processed/tableau_revenue_trends.csv
+!data/processed/tableau_product_performance.csv
+!data/processed/tableau_rfm_customers.csv
+!data/processed/rfm_segments.csv
+!data/processed/kpis.csv
+
+# Keep all plots
+!data/processed/*.png
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Tableau workbook (binary — optional to track)
+# tableau/*.twbx
